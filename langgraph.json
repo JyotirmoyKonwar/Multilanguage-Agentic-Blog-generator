@@ -1,0 +1,8 @@
+{
+    "dependencies":["."],
+    "graphs":{
+        "blog_generator_agent":"./src/graph/graph_builder.py:graph"
+    },
+    "env":"./.env"
+
+}

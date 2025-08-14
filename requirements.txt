@@ -1,0 +1,10 @@
+fastapi
+langchain
+langgraph
+streamlit
+langchain_core
+langchain_community
+langchain_groq
+uvicorn
+watchdog
+langgraph-cli[inmem]
